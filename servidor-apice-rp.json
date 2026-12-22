@@ -1,0 +1,495 @@
+{
+  "nome": "Ápice RP",
+  "slug": "apice-rp",
+  "descricao": "Servidor de roleplay com whitelist, organizações, loja e suporte.",
+  "secao": "gaming",
+  "estilo": "roleplay",
+  "declaracao": true,
+  "cargos": [
+    {
+      "key": "dono",
+      "nome": "👑 Dono",
+      "cor": "#FFD700",
+      "tipo": "owner",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "admin",
+      "nome": "⚡ Administrador",
+      "cor": "#E74C3C",
+      "tipo": "admin",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "mod",
+      "nome": "🛡️ Moderador",
+      "cor": "#3498DB",
+      "tipo": "mod",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "suporte",
+      "nome": "🎧 Suporte",
+      "cor": "#2ECC71",
+      "tipo": "support",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "vip",
+      "nome": "💎 VIP",
+      "cor": "#9B59B6",
+      "tipo": "vip",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "policia",
+      "nome": "👮 Polícia",
+      "cor": "#1F4E9B",
+      "tipo": "cosmetic",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "hospital",
+      "nome": "🚑 Hospital",
+      "cor": "#FF6B81",
+      "tipo": "cosmetic",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "mecanica",
+      "nome": "🔧 Mecânica",
+      "cor": "#E67E22",
+      "tipo": "cosmetic",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "faccao1",
+      "nome": "🔴 Facção Vermelha",
+      "cor": "#B03A2E",
+      "tipo": "cosmetic",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "faccao2",
+      "nome": "🟢 Facção Verde",
+      "cor": "#1E8449",
+      "tipo": "cosmetic",
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "key": "cidadao",
+      "nome": "🏙️ Cidadão",
+      "cor": "#95A5A6",
+      "tipo": "member",
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "key": "visitante",
+      "nome": "👋 Visitante",
+      "cor": "#7F8C8D",
+      "tipo": "cosmetic",
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categorias": [
+    {
+      "nome": "📌 INFORMAÇÕES",
+      "preset": "leitura",
+      "canais": [
+        {
+          "nome": "👋┃bem-vindo",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "📜┃regras",
+          "tipo": "texto",
+          "topico": "Leia antes de jogar"
+        },
+        {
+          "nome": "📢┃anuncios",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🌐┃conectar",
+          "tipo": "texto",
+          "topico": "IP e como entrar na cidade"
+        }
+      ]
+    },
+    {
+      "nome": "📝 WHITELIST",
+      "canais": [
+        {
+          "nome": "📝┃fazer-whitelist",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "✅┃resultados",
+          "tipo": "texto",
+          "topico": "",
+          "preset": "leitura"
+        }
+      ]
+    },
+    {
+      "nome": "💬 COMUNIDADE",
+      "preset": "membros",
+      "canais": [
+        {
+          "nome": "💬┃chat-geral",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "📸┃prints-e-clips",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "💡┃sugestoes",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Geral 1",
+          "tipo": "voz",
+          "limite": 0
+        },
+        {
+          "nome": "🔊 Geral 2",
+          "tipo": "voz",
+          "limite": 0
+        },
+        {
+          "nome": "🎮 Dupla",
+          "tipo": "voz",
+          "limite": 2
+        }
+      ]
+    },
+    {
+      "nome": "🎫 SUPORTE",
+      "canais": [
+        {
+          "nome": "🎫┃abrir-ticket",
+          "tipo": "texto",
+          "topico": "",
+          "preset": "leitura"
+        },
+        {
+          "nome": "🚨┃denuncias",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "⏳ Aguardando Suporte",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "💎 LOJA",
+      "preset": "leitura",
+      "canais": [
+        {
+          "nome": "🛒┃loja",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "⭐┃avaliacoes",
+          "tipo": "texto",
+          "topico": ""
+        }
+      ]
+    },
+    {
+      "nome": "💎 ÁREA VIP",
+      "preset": "vip",
+      "canais": [
+        {
+          "nome": "💎┃chat-vip",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "💎 Sala VIP",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "👮 POLÍCIA",
+      "overwrites": [
+        {
+          "alvo": "@everyone",
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        {
+          "alvo": "policia",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "ReadMessageHistory",
+            "Connect",
+            "Speak"
+          ]
+        },
+        {
+          "alvo": "#staff",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "Connect",
+            "Speak"
+          ]
+        }
+      ],
+      "canais": [
+        {
+          "nome": "👮┃avisos",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "👮┃chat",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Rádio POLÍCIA",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "🚑 HOSPITAL",
+      "overwrites": [
+        {
+          "alvo": "@everyone",
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        {
+          "alvo": "hospital",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "ReadMessageHistory",
+            "Connect",
+            "Speak"
+          ]
+        },
+        {
+          "alvo": "#staff",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "Connect",
+            "Speak"
+          ]
+        }
+      ],
+      "canais": [
+        {
+          "nome": "🚑┃avisos",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🚑┃chat",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Rádio HOSPITAL",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "🔧 MECÂNICA",
+      "overwrites": [
+        {
+          "alvo": "@everyone",
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        {
+          "alvo": "mecanica",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "ReadMessageHistory",
+            "Connect",
+            "Speak"
+          ]
+        },
+        {
+          "alvo": "#staff",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "Connect",
+            "Speak"
+          ]
+        }
+      ],
+      "canais": [
+        {
+          "nome": "🔧┃avisos",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔧┃chat",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Rádio MECÂNICA",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "🔴 VERMELHA",
+      "overwrites": [
+        {
+          "alvo": "@everyone",
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        {
+          "alvo": "faccao1",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "ReadMessageHistory",
+            "Connect",
+            "Speak"
+          ]
+        },
+        {
+          "alvo": "#staff",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "Connect",
+            "Speak"
+          ]
+        }
+      ],
+      "canais": [
+        {
+          "nome": "🔴┃avisos",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔴┃chat",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Rádio VERMELHA",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "🟢 VERDE",
+      "overwrites": [
+        {
+          "alvo": "@everyone",
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        {
+          "alvo": "faccao2",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "ReadMessageHistory",
+            "Connect",
+            "Speak"
+          ]
+        },
+        {
+          "alvo": "#staff",
+          "allow": [
+            "ViewChannel",
+            "SendMessages",
+            "Connect",
+            "Speak"
+          ]
+        }
+      ],
+      "canais": [
+        {
+          "nome": "🟢┃avisos",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🟢┃chat",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Rádio VERDE",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    },
+    {
+      "nome": "🔒 STAFF",
+      "preset": "staff",
+      "canais": [
+        {
+          "nome": "🔐┃staff",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "📋┃logs",
+          "tipo": "texto",
+          "topico": ""
+        },
+        {
+          "nome": "🔊 Reunião Staff",
+          "tipo": "voz",
+          "limite": 0
+        }
+      ]
+    }
+  ]
+}

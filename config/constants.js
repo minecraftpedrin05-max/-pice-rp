@@ -1,4 +1,4 @@
-const BOT_OWNER_ID = process.env.OWNER_ID || "1521881835171221559";
+const BOT_OWNER_ID = process.env.OWNER_ID || "1572260393080987680";
 // IDs da sua equipe no Discord, separados por vírgula (variável TEAM_IDS)
 const EQUIPE = new Set([BOT_OWNER_ID, ...String(process.env.TEAM_IDS || '').split(',').map(s => s.trim()).filter(Boolean)]);
 
